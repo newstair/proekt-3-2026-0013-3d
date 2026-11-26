@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 59.360000000000014 261.36" width="100%" height="100%" role="img">
+  <rect width="100%" height="100%" fill="#ffffff" />
+  <g transform="translate(-171.417 290.68) scale(1 -1)">
+    <path d="M 181.097 39 L 201.097 39 L 221.097 39 L 221.097 45 L 221.097 80 L 221.097 86 L 181.097 86 L 181.097 80 L 181.097 45 L 181.097 39 M 181.097 234 L 201.097 234 L 221.097 234 L 221.097 240 L 221.097 275 L 221.097 281 L 181.097 281 L 181.097 275 L 181.097 240 L 181.097 234" fill="none" stroke="#1f2937" stroke-width="1" vector-effect="non-scaling-stroke" />
+    
+  </g>
+  <g fill="#111827" font-family="Arial, Helvetica, sans-serif" text-anchor="start">
+    <text x="39.68000000000001" y="251.68" font-size="15" transform="rotate(-188 39.68000000000001 251.68)">9</text><text x="39.68000000000001" y="56.68000000000001" font-size="15" transform="rotate(-188 39.68000000000001 56.68000000000001)">9</text>
+  </g>
+</svg>

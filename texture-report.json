@@ -1,0 +1,18 @@
+{
+  "referenced": [
+    "con_ash.bmp",
+    "con_ash.jpg",
+    "con_parkett.jpg",
+    "con_parkett.bmp",
+    "con_door_oak.jpg",
+    "con_fonst.bmp",
+    "con_fonst.jpg"
+  ],
+  "missing": [],
+  "fallbacks": [
+    {
+      "missing": "con_fonst.bmp",
+      "used": "con_fonst.jpg"
+    }
+  ]
+}

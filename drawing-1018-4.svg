@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 4204.224 1211.585" width="100%" height="100%" role="img">
+  <rect width="100%" height="100%" fill="#ffffff" />
+  <g transform="translate(300.712 1035.873) scale(1 -1)">
+    <path d="M -100 -20 L -100 732.661 M -120 0 L -60 0 M -120 712.661 L -60 712.661 M -107.071 7.071 L -92.929 -7.071 M -107.071 719.732 L -92.929 705.59 M -20 812.661 L 3747.8 812.661 M 0 832.661 L 0 772.661 M 3727.8 832.661 L 3727.8 772.661 M 7.071 819.732 L -7.071 805.59 M 3734.871 819.732 L 3720.729 805.59" fill="none" stroke="#1f2937" stroke-width="1" vector-effect="non-scaling-stroke" />
+    
+  </g>
+  <g fill="#111827" font-family="Arial, Helvetica, sans-serif" text-anchor="start">
+    <text x="660.4" y="451.94100000000003" font-size="22.5" transform="rotate(-326 660.4 451.94100000000003)">512</text><text x="1127.298" y="535.311" font-size="22.5" transform="rotate(-326 1127.298 535.311)">348</text><text x="1498.056" y="554.065" font-size="22.5" transform="rotate(-326 1498.056 554.065)">281</text><text x="1840.91" y="554.065" font-size="22.5" transform="rotate(-326 1840.91 554.065)">281</text><text x="2183.764" y="554.065" font-size="22.5" transform="rotate(-326 2183.764 554.065)">281</text><text x="2526.618" y="554.065" font-size="22.5" transform="rotate(-326 2526.618 554.065)">281</text><text x="2899.059" y="573.95" font-size="22.5" transform="rotate(-326 2899.059 573.95)">352</text><text x="3352.411" y="648.2160000000001" font-size="22.5" transform="rotate(-326 3352.411 648.2160000000001)">477</text><text x="3809.746" y="725.157" font-size="22.5" transform="rotate(-326 3809.746 725.157)">374</text><text x="155.712" y="713.145" font-size="22.5" transform="rotate(-90 155.712 713.145)">713</text><text x="2119.809" y="178.2120000000001" font-size="22.5">3728</text>
+  </g>
+</svg>
